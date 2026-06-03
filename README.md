@@ -29,8 +29,8 @@ Here is a showcase of Orbit Music's premium, modern UI designed with Material 3,
 
 | | | |
 |:---:|:---:|:---:|
-| <img src="assets/Screenshot_20260528-071528.png" width="220" alt="Orbit Music Home"/> <br> <sub>Home & Recommendation</sub> | <img src="assets/Screenshot_20260528-071604.png" width="220" alt="Orbit Music Player"/> <br> <sub>App Settings</sub> | <img src="assets/Screenshot_20260528-071645.png" width="220" alt="Synced Lyrics"/> <br> <sub>Search & Category Browse</sub> |
-| <img src="assets/Screenshot_20260528-071744.png" width="220" alt="Search & Discover"/> <br> <sub>Library & Local Storage</sub> | <img src="assets/Screenshot_20260528-071802.png" width="220" alt="Library & Playlists"/> <br> <sub>Artist Profile & Playlists</sub> | <img src="assets/Screenshot_20260528-071855.png" width="220" alt="Customization Settings"/> <br> <sub>Premium Player UI</sub> |
+| <img src="assets/Screenshot_20260528-071528.png" width="220" alt="Orbit Music Home"/> <br> <sub>Home & Recommendation</sub> | <img src="assets/Screenshot_20260528-071604.png" width="220" alt="Orbit Music Player"/> <br> <sub>Playlists</sub> | <img src="assets/Screenshot_20260528-071645.png" width="220" alt="Synced Lyrics"/> <br> <sub>Search & Category Browse</sub> |
+| <img src="assets/Screenshot_20260528-071744.png" width="220" alt="Search & Discover"/> <br> <sub>Library & Local Storage</sub> | <img src="assets/Screenshot_20260528-071802.png" width="220" alt="Library & Playlists"/> <br> <sub>Artist Profile</sub> | <img src="assets/Screenshot_20260528-071855.png" width="220" alt="Customization Settings"/> <br> <sub>Premium Player UI</sub> |
 | | <img src="assets/Screenshot_20260528-071913.png" width="220" alt="Orbit Find"/> <br> <sub>Word-by-Word Lyrics</sub> | |
 
 </div>
